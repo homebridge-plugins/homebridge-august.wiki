@@ -4,8 +4,11 @@ Here are some of the common problems you may experience with the plugin and how 
 
 If the plugin cannot start or log in:
 
-- Check your August/Yale credentials, and remember the first login needs the emailed/texted verification code entering into the settings
-- The log usually contains the exact reason - enable debug mode (Homebridge UI → Settings → Log Settings → debug level) and restart for more detail
+- Check your August/Yale credentials, and remember the first login needs the emailed/texted verification code entering into the settings. The log says *"A verification code has been requested and should arrive by email or text shortly"* when it is waiting for one
+- Pick the right **Account Brand** in the settings
+- **Yale Home** accounts (common outside North America) can no longer sign in through this plugin - Yale has switched off password login. Check whether your lock supports native HomeKit instead
+- If you see 403 errors, check the **Country Code** in the settings
+- The log usually contains the exact reason. For more detail, set this plugin's **Plugin Logging Level** to **Debug**, or turn on **Homebridge Debug Mode** (Homebridge UI → Settings → Startup & Environment; a child bridge has its own Debug Mode in its child bridge settings), then restart
 
 ## Devices Not Appearing or Not Responding
 
