@@ -1,7 +1,7 @@
 ## Supported August Devices
 
-- August Smart lock (AUG-SL04-C03-N04)
-- August Smart Lock Pro 3rd Gee (AUG-SL03-C02-G03-C)
+- August Smart Lock (AUG-SL04-C03-N04)
+- August Smart Lock Pro 3rd Gen (AUG-SL03-C02-G03-C)
 - August WiFi Smart Lock (Gen 4)
 
 ## Supported Yale Devices
