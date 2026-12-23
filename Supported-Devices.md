@@ -6,5 +6,5 @@
 
 ## Supported Yale Devices
 - Yale Assure Lock (AUG-MD01)
-- Yale Assure Lock 2 (YDR410)
-- Yale Assure Lock SL (YDR256)
+- Yale Assure Lock 2 (YRD410)
+- Yale Assure Lock SL (YRD256)
