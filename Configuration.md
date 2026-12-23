@@ -44,7 +44,7 @@ Add the following to your configuration file inside the `platforms` array.
 | `excludeLockIds` | `array` | - | List of Lock IDs to exclude from HomeKit. Locks with these IDs will not be discovered or registered. |
 | `refreshRate` | `number` | - | Indicates the number of seconds between polls of August API. |
 | `pushRate` | `number` | - | Seconds to wait after a lock or unlock before sending it to the August API, so changes made in quick succession are sent once. Defaults to 0.1. |
-| `logging` | `string` | `` | None turns off all messages from this plugin. Standard shows normal activity, warnings and errors. Debug adds detailed messages, and is what to use when reporting a problem. Default behaves the same as Standard. |
+| `logging` | `string` | `default` | None turns off all messages from this plugin. Standard shows normal activity, warnings and errors. Debug adds detailed messages, and is what to use when reporting a problem. Default behaves the same as Standard, and also shows debug messages when Homebridge's own debug mode is on. |
 | `allowInvalidCharacters` | `boolean` | - | If true, invalid characters will be allowed in the device name. |
 | `disableCountryCodeNormalization` | `boolean` | `false` | If true, country code normalization will be disabled. Note: Some country codes (like CA) may cause 403 errors if not normalized to US. |
 | `disableMatter` | `boolean` | `false` | If true, Matter support will be disabled and the plugin will use the legacy HAP protocol instead, even when Homebridge Matter is available. |
