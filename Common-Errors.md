@@ -14,6 +14,7 @@ If the plugin cannot start or log in:
 
 - Restart Homebridge after any configuration change
 - Check the device works in its own manufacturer app first - the plugin can only see what the account sees
+- If your lock already works with HomeKit by itself, the plugin skips it. Turn on **Override HomeKit Enabled** for that lock to add it anyway
 
 ## Getting More Help
 
